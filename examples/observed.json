@@ -1,0 +1,38 @@
+[
+  {
+    "Setting": "Update interface",
+    "First": "Blocked",
+    "Second": "Allowed",
+    "Finding": "Compare scope"
+  },
+  {
+    "Setting": "Automatic updates",
+    "First": "Disabled",
+    "Second": "Enabled",
+    "Finding": "Compare scope"
+  },
+  {
+    "Setting": "Scan schedule",
+    "First": "02:00",
+    "Second": "04:00",
+    "Finding": "Compare scope"
+  },
+  {
+    "Setting": "Signature interval",
+    "First": "4 hours",
+    "Second": "4 hours",
+    "Finding": "Values match"
+  },
+  {
+    "Setting": "Remote SAM",
+    "First": "Lab rule A",
+    "Second": "Lab rule A",
+    "Finding": "Values match"
+  },
+  {
+    "Setting": "Routing service",
+    "First": "Unknown",
+    "Second": "Disabled",
+    "Finding": "Need evidence"
+  }
+]

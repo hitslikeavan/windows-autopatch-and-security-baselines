@@ -1,0 +1,7 @@
+Setting,AuthorityA,ValueA,AuthorityB,ValueB
+Update interface,Legacy GPO,Blocked,MDM,Allowed
+Automatic updates,Legacy GPO,Disabled,MDM,Enabled
+Scan schedule,Baseline,02:00,AV policy,04:00
+Signature interval,Baseline,4 hours,AV policy,4 hours
+Remote SAM,Baseline,Lab rule A,Identity policy,Lab rule A
+Routing service,Custom CSP,Unknown,Baseline,Disabled
